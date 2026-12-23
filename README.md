@@ -25,7 +25,7 @@ python get_assets.py
 python verify16.py
 ```
 
-已有完整工程压缩包时，可用 `python get_assets.py "MOSS-Space-Elevator-v1.0.0.zip"` 从本地补齐素材，无需重复下载。
+如果网络受限，或已有完整工程压缩包，可用 `python get_assets.py "MOSS-Space-Elevator-v1.0.0.zip"` 从本地补齐素材，无需重复下载。下载的模型和素材不纳入 Git 跟踪。修改模型前请另存新文件，便于保留自己的版本。
 
 ## 先打开场景
 

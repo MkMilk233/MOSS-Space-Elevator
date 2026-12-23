@@ -6,6 +6,8 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import os
+import subprocess
 import shutil
 import tempfile
 import urllib.request
@@ -63,6 +65,28 @@ def install(archive: Path, files: list[tuple[str, Path]]) -> None:
     print(f'Installed {len(files)} files. To verify the full tree, run python verify16.py')
 
 
+def fetch(archive: Path) -> None:
+    # Windows validates HTTPS with its native certificate store. Some embedded
+    # Python distributions do not include the same intermediate certificates.
+    if os.name == 'nt' and 'SystemRoot' in os.environ:
+        curl = Path(os.environ['SystemRoot']) / 'System32' / 'curl.exe'
+        if curl.is_file():
+            subprocess.run([
+                str(curl), '-q', '--fail', '--location', '--max-redirs', '5',
+                '--proto', '=https', '--proto-redir', '=https', '--connect-timeout', '30',
+                '--max-time', '1800', '--max-filesize', str(LENGTH), '--progress-bar',
+                '--output', str(archive), URL,
+            ], check=True)
+            return
+    with urllib.request.urlopen(URL, timeout=120) as stream, archive.open('xb') as output:
+        if not stream.geturl().startswith('https://'):
+            raise ValueError('An HTTPS download is required')
+        for chunk in iter(lambda: stream.read(1024 * 1024), b''):
+            if output.tell() + len(chunk) > LENGTH:
+                raise ValueError('The archive is larger than expected')
+            output.write(chunk)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('archive', nargs='?', type=Path, help='Local release ZIP, for offline use')
@@ -77,13 +101,13 @@ def main() -> None:
     print(f'Downloading {ARCHIVE} (263 MiB) from GitHub Releases')
     with tempfile.TemporaryDirectory() as tmp:
         archive = Path(tmp) / ARCHIVE
-        with urllib.request.urlopen(URL, timeout=120) as stream, archive.open('xb') as output:
-            if not stream.geturl().startswith('https://'):
-                raise ValueError('An HTTPS download is required')
-            for chunk in iter(lambda: stream.read(1024 * 1024), b''):
-                if output.tell() + len(chunk) > LENGTH:
-                    raise ValueError('The archive is larger than expected')
-                output.write(chunk)
+        try:
+            fetch(archive)
+        except (OSError, subprocess.CalledProcessError, ValueError) as exc:
+            raise SystemExit(
+                f'Could not download {ARCHIVE}: {exc}\n'
+                f'Download the ZIP from {URL} and run python get_assets.py <path-to-ZIP>.'
+            ) from exc
         install(archive, files)
 
 

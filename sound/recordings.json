@@ -1,0 +1,219 @@
+[
+  {
+    "name": "shuttle.ogg",
+    "link": "https://freesound.org/people/klangfabrik/sounds/220127/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - shuttlelaunch.wav by klangfabrik",
+    "sha256": "57974cf38895669dd87bac2eca118006ecef5065b51c1913f557fe53cce0f6a2",
+    "creator": "klangfabrik",
+    "source_preview": "https://cdn.freesound.org/previews/220/220127_181941-hq.ogg",
+    "note": "Uploader describes an edit of public-domain and NASA recordings. Review the original recording chain before release."
+  },
+  {
+    "name": "bolt.mp3",
+    "link": "https://freesound.org/people/Walking.With.Microphones/sounds/813096/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - A powerful clap of thunder (192 kHz, 32 bit) by Walking.With.Microphones",
+    "sha256": "c1bbf09be145474b8b384e997e8dcc2ca0b29d2eebfdf4229883ad7de98b1956",
+    "creator": "Walking.With.Microphones",
+    "source_preview": "https://cdn.freesound.org/previews/813/813096_4835746-hq.mp3"
+  },
+  {
+    "name": "rumbles.mp3",
+    "link": "https://freesound.org/people/gpag1/sounds/392485/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Thunder.wav by gpag1",
+    "sha256": "4c4a83a3563755063b94063be1881758b1a39835a9104859b0b5065b5909c5ec",
+    "creator": "gpag1",
+    "source_preview": "https://cdn.freesound.org/previews/392/392485_3268195-hq.mp3"
+  },
+  {
+    "name": "thunder.mp3",
+    "link": "https://freesound.org/people/cognito%20perceptu/sounds/347853/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - thunder crack.wav by cognito perceptu",
+    "sha256": "14afbb6954a1c3980a60fa833d2e2d14e28fb97c33f30a00e001a9e07ad74795",
+    "creator": "cognito%20perceptu",
+    "source_preview": "https://cdn.freesound.org/previews/347/347853_57789-hq.mp3"
+  },
+  {
+    "name": "floor.mp3",
+    "link": "https://freesound.org/people/Nox_Sound/sounds/569555/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Foley_Impact_Metal_Long_Mono.wav by Nox_Sound",
+    "sha256": "cea7f8ce521a0c2b7d78f2f52775ecf64132a92aba7ffa0a339331aa9ce11cb9",
+    "creator": "Nox_Sound",
+    "source_preview": "https://cdn.freesound.org/previews/569/569555_9250976-hq.mp3"
+  },
+  {
+    "name": "dome.mp3",
+    "link": "https://freesound.org/people/kyles/sounds/637679/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - metal hits iron dome sink tank resonant.flac by kyles",
+    "sha256": "135be77dbfc1d64a604366849e3a82c31fc93019302ccd89d1cbc1c2e0a9f742",
+    "creator": "kyles",
+    "source_preview": "https://cdn.freesound.org/previews/637/637679_612689-hq.mp3"
+  },
+  {
+    "name": "haul.mp3",
+    "link": "https://freesound.org/people/RutgerMuller/sounds/104350/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Metal Machinery Rumbling in Large Basement.aif by RutgerMuller",
+    "sha256": "f05d4bbdbc56741f7f024e17e02416f39a53aca1a430e4086c118e7c84ddb759",
+    "creator": "RutgerMuller",
+    "source_preview": "https://cdn.freesound.org/previews/104/104350_179538-hq.mp3"
+  },
+  {
+    "name": "rust.mp3",
+    "link": "https://freesound.org/people/dslrguide/sounds/321480/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Metal Scrape by dslrguide",
+    "sha256": "e36dd4f89f5eb4ce45f5c95f584f4c16f3f3df0c27b1969ff6a22c3fb1681c97",
+    "creator": "dslrguide",
+    "source_preview": "https://cdn.freesound.org/previews/321/321480_5485024-hq.mp3"
+  },
+  {
+    "name": "drag.mp3",
+    "link": "https://freesound.org/people/bsumusictech/sounds/62332/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Sheet metal shake and drag.wav by bsumusictech",
+    "sha256": "66e363baea4800853bd27ac4b5fc44f49e2c272aa055bacff3453d0b13ea1026",
+    "creator": "bsumusictech",
+    "source_preview": "https://cdn.freesound.org/previews/62/62332_791247-hq.mp3"
+  },
+  {
+    "name": "ice.mp3",
+    "link": "https://freesound.org/people/davilca/sounds/677230/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Break Ice by davilca",
+    "sha256": "3e60a2f936aee66963f01effb0c9cdb03f18dd640a3750659c93294f1655b3e4",
+    "creator": "davilca",
+    "source_preview": "https://cdn.freesound.org/previews/677/677230_1177772-hq.mp3"
+  },
+  {
+    "name": "impact.mp3",
+    "link": "https://freesound.org/people/RyanKingArt/sounds/620077/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Metal Impact by RyanKingArt",
+    "sha256": "7e402e1a3c7394e3039746063b8ccb96a065bbdde229ed39f0278f347ebf2d19",
+    "creator": "RyanKingArt",
+    "source_preview": "https://cdn.freesound.org/previews/620/620077_11069322-hq.mp3"
+  },
+  {
+    "name": "crash.mp3",
+    "link": "https://freesound.org/people/Feedbackdesignz/sounds/245714/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Metal_Crash.wav by Feedbackdesignz",
+    "sha256": "48de2d735d5e933c3a1b6dc6917a0414e573c60b91b7faad8cf10d7eb8ec5129",
+    "creator": "Feedbackdesignz",
+    "source_preview": "https://cdn.freesound.org/previews/245/245714_3601976-hq.mp3"
+  },
+  {
+    "name": "glass.mp3",
+    "link": "https://freesound.org/people/unfa/sounds/221531/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Glass Break 3 by unfa",
+    "sha256": "81dc4c60690c988d245ddeaf7ac1f6cea9bf580f77d9bd38076818f3ec793033",
+    "creator": "unfa",
+    "source_preview": "https://cdn.freesound.org/previews/221/221531_1038806-hq.mp3"
+  },
+  {
+    "name": "wheels.mp3",
+    "link": "https://freesound.org/people/felix.blume/sounds/238255/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Contact-Microphone recording of a train passing by by felix.blume",
+    "sha256": "c8882e00806297236b15568b722c960e505a7a5532c670fa267a2009486f7a3a",
+    "creator": "felix.blume",
+    "source_preview": "https://cdn.freesound.org/previews/238/238255_1661766-hq.mp3"
+  },
+  {
+    "name": "rail.mp3",
+    "link": "https://freesound.org/people/ProductionNow/sounds/455045/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Train Rumble and Rattle by ProductionNow",
+    "sha256": "f5d66b065ec50dc96af565ff01eba791d907c21b2c079b4d762971abe2b53c99",
+    "creator": "ProductionNow",
+    "source_preview": "https://cdn.freesound.org/previews/455/455045_3646900-hq.mp3"
+  },
+  {
+    "name": "train.mp3",
+    "link": "https://freesound.org/people/Walter_Odington/sounds/26215/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - train by fast.wav by Walter_Odington",
+    "sha256": "aacd8baf67f4918cdcf65b4e2e7387e7531aa70fab8335ada321eb379b88a3c0",
+    "creator": "Walter_Odington",
+    "source_preview": "https://cdn.freesound.org/previews/26/26215_48671-hq.mp3"
+  },
+  {
+    "name": "osaka.mp3",
+    "link": "https://freesound.org/people/Heigh-hoo/sounds/17204/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - bound_for_osaka.aif by Heigh-hoo",
+    "sha256": "69cdd3e995b2541e6e759c0d0b84741914f4f86ab4092e8ab879f7897ac04aea",
+    "creator": "Heigh-hoo",
+    "source_preview": "https://cdn.freesound.org/previews/17/17204_21830-hq.mp3"
+  },
+  {
+    "name": "bridge.mp3",
+    "link": "https://freesound.org/people/colinsullivan/sounds/189450/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - high-st-bridge_singing-bridge_metallic_industrial.aif by colinsullivan",
+    "sha256": "1fa4920ecde9b5e546747410868a3020d891f2613b4190a0dcdb9793b5977d3b",
+    "creator": "colinsullivan",
+    "source_preview": "https://cdn.freesound.org/previews/189/189450_2597894-hq.mp3"
+  },
+  {
+    "name": "cable.mp3",
+    "link": "https://freesound.org/people/vnss/sounds/100401/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - steelcable_deck_contact2.wav by vnss",
+    "sha256": "fbb5a66437fa45c114b873d16b6f67a925503ccdac5d4d387e093191116654d2",
+    "creator": "vnss",
+    "source_preview": "https://cdn.freesound.org/previews/100/100401_57225-hq.mp3"
+  },
+  {
+    "name": "chimney.mp3",
+    "link": "https://freesound.org/people/Sadiquecat/sounds/861997/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - IR Balloon 5m away in tunnel - Inside Industrial Chimney - (NT5o) 2 by Sadiquecat",
+    "sha256": "47b054d6e57c437f20af6a47db8deac1399712aaa8a95262275a981d98a56c2c",
+    "creator": "Sadiquecat",
+    "source_preview": "https://cdn.freesound.org/previews/861/861997_5287430-hq.mp3"
+  },
+  {
+    "name": "wall.mp3",
+    "link": "https://freesound.org/people/johnnyguitar01/sounds/423712/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - The Knights Hall IR.wav by johnnyguitar01",
+    "sha256": "438c664af8172e0fe98718f329d735be2ac73e25d6ae5fc6968df7e121a4000b",
+    "creator": "johnnyguitar01",
+    "source_preview": "https://cdn.freesound.org/previews/423/423712_4844309-hq.mp3"
+  },
+  {
+    "name": "lift.mp3",
+    "link": "https://freesound.org/people/Ed_Haa/sounds/653998/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Old Elevator.WAV by Ed_Haa",
+    "sha256": "0ac4ebb3c8497f2f7f6b9780ddd3667be0329334a1033938239eec9ab48fad3a",
+    "creator": "Ed_Haa",
+    "source_preview": "https://cdn.freesound.org/previews/653/653998_1858063-hq.mp3"
+  },
+  {
+    "name": "old.mp3",
+    "link": "https://freesound.org/people/jrosin/sounds/209973/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - Very old lift.flac by jrosin",
+    "sha256": "35a4f3f10b312a0142b2ac08db31caa5f49f03a6f06100cfb9c4c90e232f0940",
+    "creator": "jrosin",
+    "source_preview": "https://cdn.freesound.org/previews/209/209973_2713464-hq.mp3"
+  },
+  {
+    "name": "braketrain.mp3",
+    "link": "https://freesound.org/people/blaukreuz/sounds/188174/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Freesound - 130512_REweissenfels_AT_4816_R.wav by blaukreuz",
+    "sha256": "5c5015d8d4c012bdb8b88424d8f590b9c7612446025b34501b5847fece5a2fa6",
+    "creator": "blaukreuz",
+    "source_preview": "https://cdn.freesound.org/previews/188/188174_623488-hq.mp3"
+  }
+]
